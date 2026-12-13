@@ -1,0 +1,14 @@
+{
+	"name": "icloud-discord-bot",
+	"private": true,
+	"version": "0.1.0",
+	"description": "iCloud Calendar to Discord notifications with Cloudflare Workers",
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy",
+		"tail": "wrangler tail"
+	},
+	"devDependencies": {
+		"wrangler": "^4.0.0"
+	}
+}

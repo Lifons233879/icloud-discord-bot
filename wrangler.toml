@@ -1,0 +1,10 @@
+name = "icloud-discord-bot"
+main = "src/worker.js"
+compatibility_date = "2026-12-13"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "CALENDAR_STATE"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
